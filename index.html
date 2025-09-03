@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+  <meta charset="utf-8" />
+  <title>My Profile</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="自己紹介サイト（カード型レイアウト）" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+
+  <!-- ヘッダー -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <!-- ロゴ-->
+      <a class="logo" href="#">     <!-- ロゴからTOPページへ戻るリンクの設定　不要な場合はimg~のみ -->
+       <img src="img/logo.png" alt="logo" class="header-logo">
+      </a>
+      <nav>
+        <ul class="nav">
+          <li><a href="#profile">Profile</a></li>
+          <li><a href="#hobby">Hobby</a></li>
+          <li><a href="#work">Work</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- メインビジュアル（余白の影響を受けないようにする） -->
+     <div class="main-visual-wrapper">
+       <img src="img/main_visual.png" alt="メインビジュアル" class="main_visual">
+     </div>
+
+    <!-- プロフィール（上段：カード1枚） -->
+    <section id="profile" class="section">
+      <div class="container">
+        <article class="card profile-card">     <!-- class="･･･"の中にスペースを入れるとそれぞれ個別のクラスとして扱える -->
+          <img src="img/face.png" alt="プロフィール写真" class="avatar" />
+          <h1 class="name">うっちー@58期</h1>
+          <p class="affiliation">RareTECH 58期生</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Hobby（下段：ホビーカード3枚） -->
+    <section id="hobby" class="section">
+      <div class="container">
+        <h2 class="section-title">-Hobby-</h2>
+
+        <div class="hobby-grid"><!-- ← Grid（3列） -->
+          <article class="card hobby-card">
+            <img src="img/hobby1.png" alt="マンガを読むイメージ" class="hobby-image" />
+            <h2 class="hobby-title">マンガを読む</h2>
+            <p class="hobby-desc">休日にダラダラしながら読むのが最高！</p>
+          </article>
+
+          <article class="card hobby-card">
+            <img src="img/hobby2.png" alt="スポーツ観戦のイメージ" class="hobby-image" />
+            <h3 class="hobby-title">スポーツ観戦</h3>
+            <p class="hobby-desc">最近はバレーボールがおもしろい！</p>
+          </article>
+
+          <article class="card hobby-card">
+            <img src="img/hobby3.png" alt="プログラミングのイメージ" class="hobby-image" />
+            <h3 class="hobby-title">プログラミング</h3>
+            <p class="hobby-desc">こう言えるように......学習中</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Work（下段：ワークカード4枚） -->
+    <section id="work" class="section">
+      <div class="container">
+        <h2 class="section-title">-Work-</h2>
+
+        <div class="work-grid"><!-- ← Grid（4列） -->
+          <article class="card work-card">
+            <img src="img/work1.png" alt="講師" class="work-image" />
+            <h2 class="work-title">講師</h2>
+            <p class="work-desc">ビジネス・ヒューマン系、IT系ともOK</p>
+          </article>
+
+           <article class="card work-card">
+            <img src="img/work2.png" alt="ディレクター" class="work-image" />
+            <h2 class="work-title">ディレクター</h2>
+            <p class="work-desc">プロジェクトきっちり着地させます</p>
+          </article>
+
+           <article class="card work-card">
+            <img src="img/work3.png" alt="営業" class="work-image" />
+            <h2 class="work-title">営業</h2>
+            <p class="work-desc">売上UP</p>
+          </article>
+
+            <article class="card work-card">
+            <img src="img/work4.png" alt="エンジニア" class="work-image" />
+            <h2 class="work-title">エンジニア</h2>
+            <p class="work-desc">ネットワークもプログラミングもお任せを（2年後の目標）</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- フッター -->
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2025 うっちー</p>
+    </div>
+  </footer>
+
+</body>
+</html>
